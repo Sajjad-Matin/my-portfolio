@@ -12,12 +12,25 @@ import Link from "next/link";
 import portfolio from "../public/projects/portfolio.png";
 import edulearn from "../public/projects/edulearn.png"
 import rems from "../public/projects/rems.png"
+import hadi from "../public/projects/hadi.png"
 
 export default function ProjectsSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
 
   const projects = [
+    {
+      title: "Mohammad Hadi Mohammadi – Personal Portfolio",
+      description:
+        "A modern personal portfolio website designed for a multimedia designer and motion artist, showcasing creative projects, professional experience, and design expertise through an engaging visual experience and a polished interface.",
+      tech: [
+        "React.js + TypeScript",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      image: hadi,
+      link: "https://mohammad-hadi-mohammadi.vercel.app",
+    },
     {
       title: "Real Estate Management System",
       description:
