@@ -51,13 +51,13 @@ export default function AboutSection() {
             <div className="absolute -inset-4 bg-gradient-to-r from-blue-600 to-purple-600 rounded-[2.5rem] blur-2xl opacity-20 group-hover:opacity-40 transition duration-500" />
 
             <div className="relative aspect-square rounded-[2.5rem] overflow-hidden border border-white/20 shadow-2xl bg-slate-900/50 backdrop-blur-sm">
-              <Image
+              {/* <Image
                 src="/IMG_8951.jpg"
                 alt="Sajjad Matin"
                 fill
                 className="object-cover object-top transition-transform duration-700 group-hover:scale-110"
                 sizes="(max-width: 768px) 100vw, 50vw"
-              />
+              /> */}
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           </motion.div>
