@@ -15,12 +15,24 @@ import rems from "../public/projects/rems.png"
 import hadi from "../public/projects/hadi.png"
 import maktabyar from "../public/projects/maktabyar.png"
 import mazari from "../public/projects/mazari.jpeg"
+import kingova from "../public/projects/kingova.png"
 
 export default function ProjectsSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
 
   const projects = [
+    {
+      title: "Kingova — School Management Mobile Application",
+      description: "Kingova is a school management app that simplifies academic communication and daily school activities. Students can access homework, grades, schedules, and learning resources, while teachers can manage classes, assignments, and student performance.",
+      tech: [
+        "React Native",
+        "Expo",
+        "TypeScript",
+      ],
+      image: kingova,
+      link: "https://play.google.com/store/apps/details?id=com.kingacademy.app&hl=en",
+    },
     {
       title: "Mazari Shenasi – Audiobook App",
       description: "A mobile audiobook application dedicated to Mazari Shenasi, allowing users to listen to recorded books through an intuitive interface designed for an accessible and engaging listening experience.",
