@@ -29,6 +29,7 @@ export default function ProjectsSection() {
         "React Native",
         "Expo",
         "TypeScript",
+        "Laravel"
       ],
       image: kingova,
       link: "https://play.google.com/store/apps/details?id=com.kingacademy.app&hl=en",
