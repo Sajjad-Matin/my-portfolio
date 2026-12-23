@@ -10,6 +10,14 @@ export default function ExperienceSection() {
 
   const experiences = [
     {
+      company: "Remote | Germany (International Student)",
+      role: "Private Programming Mentor & Full-Stack Development Tutor",
+      period: "Jan 2026 - Present",
+      description:
+        "Provided one-on-one online mentorship in frontend and backend development, web design, and practical AI engineering, covering technologies from JavaScript and Django to embeddings, RAG, and AI chatbot development.",
+      tags: ["HTML", "CSS", "JavaScript", "Python", "Django", "AI Engineering"],
+    },
+    {
       company: "Fanaven Technology.",
       role: "Full Stack Developer & Programming Instructor",
       period: "Jan 2026 - Present",
