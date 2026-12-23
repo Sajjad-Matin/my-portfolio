@@ -128,7 +128,7 @@ export default function Footer() {
               </p>
               <div className="flex flex-col gap-2">
                 <a
-                  href="mailto:contact@sajjadmatin.com"
+                  href="mailto:sajjadmatinm@gmail.com"
                   className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 font-medium hover:underline"
                 >
                   sajjadmatinm@gmail.com
