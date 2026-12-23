@@ -13,12 +13,27 @@ import portfolio from "../public/projects/portfolio.png";
 import edulearn from "../public/projects/edulearn.png"
 import rems from "../public/projects/rems.png"
 import hadi from "../public/projects/hadi.png"
+import maktabyar from "../public/projects/maktabyar.png"
 
 export default function ProjectsSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
 
   const projects = [
+    {
+  title: "MaktabYar – Timetable Generator & Management System",
+  description:
+    "A web-based platform designed to simplify school timetable management, helping administrators organize teachers, classes, and schedules through an intuitive interface.",
+  tech: [
+    "Next.js",
+    "Tailwind CSS",
+    "NestJS",
+    "PostgreSQL",
+    "Prisma"
+  ],
+  image: maktabYar,
+  link: "https://maktab-yar-beta.vercel.app",
+},
     {
       title: "Mohammad Hadi Mohammadi – Personal Portfolio",
       description:
