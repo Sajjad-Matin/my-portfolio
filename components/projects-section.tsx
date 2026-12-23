@@ -14,6 +14,7 @@ import edulearn from "../public/projects/edulearn.png"
 import rems from "../public/projects/rems.png"
 import hadi from "../public/projects/hadi.png"
 import maktabyar from "../public/projects/maktabyar.png"
+import mazari from "../public/projects/mazari.jpeg"
 
 export default function ProjectsSection() {
   const ref = useRef(null);
@@ -21,19 +22,30 @@ export default function ProjectsSection() {
 
   const projects = [
     {
-  title: "MaktabYar – Timetable Generator & Management System",
-  description:
-    "A web-based platform designed to simplify school timetable management, helping administrators organize teachers, classes, and schedules through an intuitive interface.",
-  tech: [
-    "Next.js",
-    "Tailwind CSS",
-    "NestJS",
-    "PostgreSQL",
-    "Prisma"
-  ],
-  image: maktabyar,
-  link: "https://maktab-yar-beta.vercel.app",
-},
+      title: "Mazari Shenasi – Audiobook App",
+      description: "A mobile audiobook application dedicated to Mazari Shenasi, allowing users to listen to recorded books through an intuitive interface designed for an accessible and engaging listening experience.",
+      tech: [
+        "React Native",
+        "Expo",
+        "TypeScript",
+      ],
+      image: mazari,
+      link: "https://drive.google.com/file/d/1x2vWlh-wawugDGNMY27y2p-shjeVi45N/view?usp=sharing",
+    },
+    {
+      title: "MaktabYar – Timetable Generator & Management System",
+      description: "A web-based platform designed to simplify school timetable management, helping administrators organize teachers, classes, and schedules through an intuitive interface.",
+      tech: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma"
+      ],
+      image: maktabyar,
+      link: "https://maktab-yar-beta.vercel.app",
+    },
     {
       title: "Mohammad Hadi Mohammadi – Personal Portfolio",
       description:
