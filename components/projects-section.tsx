@@ -31,7 +31,7 @@ export default function ProjectsSection() {
     "PostgreSQL",
     "Prisma"
   ],
-  image: maktabYar,
+  image: maktabyar,
   link: "https://maktab-yar-beta.vercel.app",
 },
     {
